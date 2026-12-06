@@ -1,0 +1,1 @@
+Sitio web de invitación de boda Melissa & Omar. Sube index.html y los cuatro archivos pase-1.html a pase-4.html a la raíz del repositorio de GitHub. Después conecta el repositorio con Render como Static Site, Build Command vacío y Publish Directory . (punto).
